@@ -1,0 +1,5 @@
+export { Cabecera } from './header'
+export { Footer } from './footer'
+export { Content, Card, CardGrid } from './content'
+export { CarouselSection as Carousel } from './carousel'
+export { Aside } from './aside'

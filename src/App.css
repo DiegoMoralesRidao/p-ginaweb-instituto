@@ -1,0 +1,60 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-top: 230px;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.main-layout {
+  display: flex;
+  flex: 1;
+  padding: 0 2rem; /* Add some padding */
+}
+
+.main-layout > :first-child {
+  flex: 3;
+}
+
+.main-layout > :last-child {
+  flex: 1;
+  margin-left: 20px;
+}
+
+
+@media (max-width: 768px) {
+  #root {
+    padding-top: 165px;
+  }
+
+  body, html {
+    font-size: 14px;
+  }
+
+  .main-layout {
+    flex-direction: column;
+    padding: 0 1rem;
+  }
+
+  .main-layout > :last-child {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  #root {
+    padding-top: 140px;
+  }
+
+  body, html {
+    font-size: 12px;
+  }
+}
